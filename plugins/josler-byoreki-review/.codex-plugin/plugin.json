@@ -1,0 +1,25 @@
+{
+  "name": "josler-byoreki-review",
+  "version": "1.0.0",
+  "description": "日本内科学会 J-OSLER の病歴要約を『病歴要約 作成と評価の手引き』に準じて添削し、添削レポートと提出用の完成稿 Word（.docx）を作る。不明なデータは【要確認】で空欄にし、創作しない。",
+  "author": { "name": "Masashi Misawa" },
+  "homepage": "https://github.com/masa-med-ai/Agent-Skills",
+  "repository": "https://github.com/masa-med-ai/Agent-Skills",
+  "license": "Proprietary",
+  "keywords": ["j-osler", "medical-education", "internal-medicine", "case-summary", "docx", "japanese"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "J-OSLER 病歴要約 添削",
+    "shortDescription": "J-OSLER の病歴要約を手引きに沿って添削し Word で出力します",
+    "longDescription": "日本内科学会 J-OSLER の病歴要約を『病歴要約 作成と評価の手引き』に準じて添削します。減点リスクの高い修正点、紙面80%以上を満たす加筆提案、カルテで確認すべき項目の一覧をまとめた添削レポートと、手引きの様式に沿った完成稿 Word を作ります。不明な検査値や日付は【要確認】として赤字で空欄にし、創作しません。患者を特定できる情報は入力前に取り除いてください。",
+    "developerName": "Masashi Misawa",
+    "category": "Education & Research",
+    "capabilities": ["Read", "Write"],
+    "websiteURL": "https://github.com/masa-med-ai/Agent-Skills",
+    "defaultPrompt": [
+      "この病歴要約を J-OSLER の手引きに沿って添削してください",
+      "この病歴要約を二次評価に通る形の完成稿 Word にしてください",
+      "この病歴要約の文量を紙面80%以上まで増やす案をください"
+    ]
+  }
+}

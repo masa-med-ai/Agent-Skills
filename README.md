@@ -203,6 +203,18 @@ J-STAGE WebAPI（記事検索 `service=3`、API キー不要）で和文文献�
 
 **使い方**：病歴要約の PDF/Word/テキスト/スクショを渡して「病歴要約を添削して」「二次評価に通る形にして」「文量を増やして」。
 
+**プラグイン版**：`plugins/josler-byoreki-review/` に Claude / Codex 両対応のプラグインとして同梱（`.claude-plugin/` と `.codex-plugin/`）。このリポジトリ自体がマーケットプレイス `masa-med-ai` になっている。
+
+```
+# Claude Code
+/plugin install josler-byoreki-review --marketplace masa-med-ai/Agent-Skills
+# Codex
+codex plugin marketplace add masa-med-ai/Agent-Skills
+codex plugin add josler-byoreki-review@masa-med-ai
+```
+
+claude.ai / Claude デスクトップアプリでは「カスタマイズ」→「プラグイン」→「追加」→「マーケットプレイスを追加」に `masa-med-ai/Agent-Skills` を入力する。
+
 > ⚠️ 日本内科学会の手引きに準拠した参照資料を同梱するため `license: Proprietary`。個人利用の範囲で使用のこと。
 
 ### notion-upload-image

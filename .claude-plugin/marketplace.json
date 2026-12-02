@@ -1,0 +1,19 @@
+{
+  "name": "masa-med-ai",
+  "owner": { "name": "Masashi Misawa" },
+  "metadata": {
+    "description": "医療者向けの自作プラグイン集（masa-med-ai/Agent-Skills）",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "josler-byoreki-review",
+      "source": "./plugins/josler-byoreki-review",
+      "description": "J-OSLER の病歴要約を手引きに沿って添削し、添削レポートと完成稿 Word を作る",
+      "version": "1.0.0",
+      "author": { "name": "Masashi Misawa" },
+      "category": "education",
+      "keywords": ["j-osler", "medical-education", "docx"]
+    }
+  ]
+}
